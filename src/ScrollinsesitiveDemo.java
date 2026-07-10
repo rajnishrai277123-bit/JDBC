@@ -11,8 +11,8 @@ public class ScrollinsesitiveDemo {
             Statement statement = con.createStatement(ResultSet.TYPE_SCROLL_INSENSITIVE,ResultSet.CONCUR_READ_ONLY);
             String query = "select *from student";
             ResultSet rs = statement.executeQuery(query);
-            System.out.println("fetch data in not live update mode..");
-           Thread.sleep(10000);
+            System.out.println("fetch data IS NOT LIVE...");
+           Thread.sleep(20000);
            rs.beforeFirst();
             while (rs.next())
             {
