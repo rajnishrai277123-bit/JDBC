@@ -14,7 +14,7 @@ public class JDBCDemo {
             Statement statement = con.createStatement();
             String query = "select *from student";
             ResultSet rs = statement.executeQuery(query);
-            System.out.println("---------Read data------");
+            System.out.println("GARI");
             while (rs.next())
             {
                 System.out.println(rs.getInt("id")+ " |"+rs.getString("stdName")+" |"+

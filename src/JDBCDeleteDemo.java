@@ -11,7 +11,7 @@ public class JDBCDeleteDemo {
             // String query = "select *from student";
             String query="DELETE FROM student where id=2";
             int update= statement.executeUpdate(query);
-            System.out.println("Inserted"+update+ "rows");
+            System.out.println("Inserted "+update+ "rows ");
 
         } catch (Exception e) {
             e.printStackTrace();
